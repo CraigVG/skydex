@@ -11,9 +11,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-14'
 viewer: data-plot
 images:
-  figure: findings/assets/gaia18aya-lotss-counterpart/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/35fc15c50fdb39adf19031ad623f669ea047071b/findings/assets/gaia18aya-lotss-counterpart/figure.png
   survey: auto
-  cutout: findings/assets/gaia18aya-lotss-counterpart/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/35fc15c50fdb39adf19031ad623f669ea047071b/findings/assets/gaia18aya-lotss-counterpart/field.jpg
   cutout_label: unWISE · north up, east left
   crosshair: false
   fov_arcsec: 204.8
@@ -88,7 +88,11 @@ reported_to: not yet
 
 The 144 MHz catalogue peak is 0.909 ± 0.122 mJy per beam. A Gaussian fit to the same mosaic gives 0.924 mJy per beam against a local RMS of 0.114. These are two reductions of the same data. Three VLASS epochs show no significant counterpart.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=331.21112647&dec=40.1440458&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/35fc15c50fdb39adf19031ad623f669ea047071b/findings/assets/gaia18aya-lotss-counterpart/figure.png). Gaia DR4 position and LoTSS DR3 radio offsets. The radio fits share the same image. The offsets alone cannot establish a counterpart.
 
 The optical position propagated to the nearest pointing date differs from the radio catalogue by 0.50 arcsec east and 0.53 arcsec north. The fitted radio source is roughly seven arcseconds across at survey resolution.
 
@@ -115,10 +119,6 @@ Run `python3 findings/code/gaia18aya-lotss-counterpart/rebuild.py` from the repo
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=331.21112647&dec=40.1440458&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
