@@ -78,7 +78,9 @@ reproduce:
     support H500687. The data release includes individual observing credits and submission identifiers.
 credit:
   observed_by: CTIO Blanco DECam teams, including the DEEP survey, and Subaru HSC observers credited in the
-    MPC records
+    MPC records.
+    Subaru HSC T09 tracklets measured and reported by participants in the COIAS citizen-science project
+    (https://web-coias.u-aizu.ac.jp/).
   measured_by: Survey teams and Craig Vander Galien
   found_by: Craig Vander Galien (@CraigVG)
 data:
@@ -144,3 +146,5 @@ AI tools carried out the search, wrote code and checked the results under Craig 
 ## Corrections
 
 None at submission.
+
+2026-12-16 · Added credit for COIAS participants. I checked the COIAS volunteer link lists [Mira-Ao/COIAS_TNO](https://github.com/Mira-Ao/COIAS_TNO) and [dkbk/misc_coias](https://github.com/dkbk/misc_coias). None of the H tracklet IDs used in this entry appeared in either list.
