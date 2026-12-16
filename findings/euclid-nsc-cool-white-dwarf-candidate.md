@@ -11,9 +11,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: data-plot
 images:
-  figure: findings/assets/euclid-nsc-cool-white-dwarf-candidate/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/52662b1c8a674d55003cc32c29127dc306e7a317/findings/assets/euclid-nsc-cool-white-dwarf-candidate/figure.png
   survey: auto
-  cutout: findings/assets/euclid-nsc-cool-white-dwarf-candidate/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/52662b1c8a674d55003cc32c29127dc306e7a317/findings/assets/euclid-nsc-cool-white-dwarf-candidate/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -93,7 +93,11 @@ reported_to: '[Data and code, 16 December 2026](https://doi.org/10.5281/zenodo.2
 
 A trajectory fitted on DECam alone predicts the held-out Euclid position to better than 0.06 arcsec. An independent reduction recovered the same track. Five Gaia controls agreed in both motion components. Removing the least reliable bands or restricting to frames with quality masks preserved the association.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=68.3857449&dec=-26.361868&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/52662b1c8a674d55003cc32c29127dc306e7a317/findings/assets/euclid-nsc-cool-white-dwarf-candidate/figure.png). DECam and Euclid DR1 magnitudes of the moving source. Adjacent points are different bands.
 
 The source moves south by about 0.44 arcsec per year. DECam sampled 18 nights. The optical colour g − r is about 1.20 mag. The attached table includes the DECam-only fit and the joint fit with Euclid. Allow about 4 mas per year for field systematics in addition to fit errors.
 
@@ -120,10 +124,6 @@ Run `python3 findings/code/euclid-nsc-cool-white-dwarf-candidate/rebuild.py` fro
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=68.3857449&dec=-26.361868&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
