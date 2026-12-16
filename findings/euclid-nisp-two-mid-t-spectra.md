@@ -11,9 +11,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-07'
 viewer: data-plot
 images:
-  figure: findings/assets/euclid-nisp-two-mid-t-spectra/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/f6f3f0c0ecce35ba1050b70e3aafc0a867ba8b72/findings/assets/euclid-nisp-two-mid-t-spectra/figure.png
   survey: auto
-  cutout: findings/assets/euclid-nisp-two-mid-t-spectra/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/f6f3f0c0ecce35ba1050b70e3aafc0a867ba8b72/findings/assets/euclid-nisp-two-mid-t-spectra/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -573,7 +573,11 @@ reported_to: not yet
 
 Each source has two spectra covering the full wavelength grid in opposite dispersion directions. Both show a J-band peak and a fall beyond the H-band peak consistent with methane. A known T7 control returned T7 in both directions. Independent VHS and DES positions support motion. The graph shows the first object in both orientations.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=18.2086786388&dec=-53.0310144184&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/f6f3f0c0ecce35ba1050b70e3aafc0a867ba8b72/findings/assets/euclid-nisp-two-mid-t-spectra/figure.png). Euclid DR1 NISP spectra of J011250 in opposite grism orientations. The shared troughs support a mid-T classification.
 
 Euclid J011250.082−530151.65 gives T5 in dithers 22557 and 22558. J013638.131−493558.33 gives T6 and T4 in 23500 and 23501. Each of these spectra covers 81 bins. The catalogue retains the signed Euclid identifiers as text.
 
@@ -600,10 +604,6 @@ Run `python3 findings/code/euclid-nisp-two-mid-t-spectra/rebuild.py` from the re
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=18.2086786388&dec=-53.0310144184&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
