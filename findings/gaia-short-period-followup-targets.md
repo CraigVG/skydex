@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: data-plot
 images:
-  figure: findings/assets/gaia-short-period-followup-targets/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/2d8387cac8d9841fbf80130f72d9e6db8d60ea51/findings/assets/gaia-short-period-followup-targets/figure.png
   survey: auto
-  cutout: findings/assets/gaia-short-period-followup-targets/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/2d8387cac8d9841fbf80130f72d9e6db8d60ea51/findings/assets/gaia-short-period-followup-targets/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -326,7 +326,11 @@ reported_to: No submission to a variable-star catalogue.
 
 Separate searches of the Gaia G transits recovered the short periods. TESS also gives 65.3841 minutes for the first star and ZTF gives 56.3634 minutes for the second. The other two rely on Gaia alone. A neighbour only 2.97 arcsec from the third star complicates ground follow-up.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=71.755468&dec=-47.877823&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/2d8387cac8d9841fbf80130f72d9e6db8d60ea51/findings/assets/gaia-short-period-followup-targets/figure.png). Gaia DR4 G transits of 4786550561005182080 at a cycle length of 65.38464 minutes. Error bars include the adopted noise floor.
 
 | Gaia DR4 | G transits | Minutes | Other survey |
 |---|---:|---:|---|
@@ -360,10 +364,6 @@ Run `python3 findings/code/gaia-short-period-followup-targets/rebuild.py` from t
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=71.755468&dec=-47.877823&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
