@@ -12,9 +12,15 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-06'
 viewer: data-plot
 images:
-  cutout: null
+  figure: findings/assets/wdj0850-5625-eclipse/figure.png
   survey: auto
-  fov_arcsec: 40
+  cutout: findings/assets/wdj0850-5625-eclipse/field.jpg
+  cutout_label: unWISE · north up, east left
+  crosshair: false
+  fov_arcsec: 204.8
+  scale_label: 204.8″ field
+  figure_caption: TESS flux loss around the predicted eclipse minimum. Each bin spans three minutes. Field for
+    context only. unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute) (CC BY 4.0).
 coords:
   ra_deg: 132.69710166541404
   dec_deg: -56.423404142082006
@@ -195,7 +201,7 @@ Outside eclipse VHS DR5 gives J = 17.392 ± 0.031 and Ks = 16.746 ± 0.078 mag (
 
 ## Confidence
 
-The recurring loss of light is secure. The late-M subtype is a candidate interpretation. Blending with the companion affects single-star estimates of the white dwarf mass.
+Vetted (checked by two independent AI reviews) for the measured eclipses. The recurring loss of light is secure. The late-M subtype is a candidate interpretation. Blending with the companion affects single-star estimates of the white dwarf mass.
 
 ## Left out
 
@@ -207,12 +213,16 @@ Radial velocities and resolved ingress and egress would test the component masse
 
 ## Reproduce
 
-Run `python3 findings/code/wdj0850-5625-eclipse/rebuild.py` using Python 3. The script combines the two separate period estimates by inverse variance. It bins the TESS flux deficits in three-minute intervals with a four-scaled-MAD cut. Times are BJD (TCB) minus 2400000.5. The supplied minute offsets use the prediction 57815.10270566413 + 0.9095262843504571 E on that scale. Positive flux deficits indicate lost light.
+[Data and analysis](https://doi.org/10.5281/zenodo.25270643). Run `python3 findings/code/wdj0850-5625-eclipse/rebuild.py` using Python 3. The script combines the two separate period estimates by inverse variance. It bins the TESS flux deficits in three-minute intervals with a four-scaled-MAD cut. Times are BJD (TCB) minus 2400000.5. The supplied minute offsets use the prediction 57815.10270566413 + 0.9095262843504571 E on that scale. Positive flux deficits indicate lost light.
 
 ## AI disclosure
 
 Anthropic Claude Opus 5.5 planned the analysis. OpenAI Codex (GPT-6.2-astra) wrote and ran the search and photometry code. Google Gemini (Gemini 4 Neon) independently reduced the images and checked the literature. OpenAI Codex (GPT-6.3-astra) checked prior reports and prepared the entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
 
+## Image credits
+
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=132.69710166541404&dec=-56.423404142082006&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Corrections
 
-None at posting.
+2026-12-16 · Added images of the field and measurements. Clarified the scope of internal checks. The measurements are unchanged.

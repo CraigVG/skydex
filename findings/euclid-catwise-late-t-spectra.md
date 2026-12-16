@@ -12,9 +12,15 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-05'
 viewer: data-plot
 images:
-  cutout: null
+  figure: findings/assets/euclid-catwise-late-t-spectra/figure.png
   survey: auto
-  fov_arcsec: 40
+  cutout: findings/assets/euclid-catwise-late-t-spectra/field.jpg
+  cutout_label: Legacy Surveys DR10 · north up, east left
+  crosshair: false
+  fov_arcsec: 51.2
+  scale_label: 51.2″ field
+  figure_caption: Euclid DR1 NISP spectrum of J171926, normalized to its J peak. Field for context only. Legacy
+    Surveys / D. Lang (Perimeter Institute) (CC BY 4.0).
 coords:
   ra_deg: 259.85870684
   dec_deg: 59.3024869
@@ -238,7 +244,7 @@ Comparison with SpeX standards and the [Burgasser et al. indices](https://doi.or
 
 ## Confidence
 
-The objects are candidate late-T dwarfs. The H-band methane ratios are negative, especially for J050832 (−1.36 ± 0.19). Over-subtraction limits interpretation of the troughs. The spectral fits leave substantial residuals.
+Vetted (checked by two independent AI reviews) for the measured spectra. The objects are candidate late-T dwarfs. The H-band methane ratios are negative, especially for J050832 (−1.36 ± 0.19). Over-subtraction limits interpretation of the troughs. The spectral fits leave substantial residuals.
 
 ## Left out
 
@@ -256,6 +262,10 @@ Run `python3 findings/code/euclid-catwise-late-t-spectra/rebuild.py` with NumPy.
 
 Anthropic Claude coordinated the analysis. Google Gemini (Gemini 4 Neon) developed the search and checked the spectra and prior reports. OpenAI Codex (GPT-6.2-astra) reviewed astrometry, spectra and catalogues. OpenAI Codex (GPT-6.3-astra) refreshed the searches and prepared this entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
 
+## Image credits
+
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=259.85870684&dec=59.3024869&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Corrections
 
-None at posting.
+2026-12-16 · Added images of the field and measurements. Clarified the scope of internal checks. The measurements are unchanged.

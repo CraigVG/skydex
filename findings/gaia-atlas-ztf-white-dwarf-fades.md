@@ -1,9 +1,9 @@
 ---
 id: gaia-atlas-ztf-white-dwarf-fades
 name: WDJ145540.89+175351.74
-short_description: One star faded in 2016 and the other dimmed twice
-claim: ATLAS localises the 2016 fading of WDJ1455+1753 and ZTF localises a second low state at WDJ0558−1449 after
-  its earlier Gaia fade.
+short_description: Ground images locate the fading of four white dwarf candidates
+claim: ATLAS and ZTF images locate flux losses at four candidate white dwarfs. Two show a later episode after
+  the Gaia fade.
 claim_type: archival characterization
 status: candidate
 kind: white-dwarf-variable-candidates
@@ -12,9 +12,15 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-05'
 viewer: data-plot
 images:
-  cutout: null
+  figure: findings/assets/gaia-atlas-ztf-white-dwarf-fades/figure.png
   survey: auto
-  fov_arcsec: 40
+  cutout: findings/assets/gaia-atlas-ztf-white-dwarf-fades/field.jpg
+  cutout_label: Legacy Surveys DR10 · north up, east left
+  crosshair: false
+  fov_arcsec: 51.2
+  scale_label: 51.2″ field
+  figure_caption: ATLAS cyan photometry of WDJ1455 and a comparison star. Positive depth means fading. Field
+    for context only. Legacy Surveys / D. Lang (Perimeter Institute) (CC BY 4.0).
 coords:
   ra_deg: 223.920379
   dec_deg: 17.897761
@@ -27,6 +33,10 @@ identifiers:
 - WDJ055851.55-144914.57
 - Gaia DR4 2992629136205665152
 - TIC 708894718
+- WDJ051455.36+421302.40
+- Gaia DR4 207188917421015808
+- WDJ073852.13-202505.20
+- Gaia DR4 5715469077082604032
 summary_rows:
 - label: J1455 ATLAS cyan
   value: 0.308 ± 0.026 mag
@@ -178,15 +188,23 @@ reproduce:
     label: Rebuild the measurements
   - path: findings/code/gaia-atlas-ztf-white-dwarf-fades/ztf0558.csv
     label: ztf0558
-  data_inputs: Gaia transits for the two IDs above, calibrated ATLAS nights for J1455 and ZTF field 306 r nights
-    for J0558 from the linked archive.
+  - path: findings/code/gaia-atlas-ztf-white-dwarf-fades/gaia0514.csv
+    label: gaia0514.csv
+  - path: findings/code/gaia-atlas-ztf-white-dwarf-fades/gaia0738.csv
+    label: gaia0738.csv
+  - path: findings/code/gaia-atlas-ztf-white-dwarf-fades/localization.csv
+    label: localization.csv
+  data_inputs: Gaia DR4 transits for four stars, ATLAS Mauna Loa and Haleakalā image measurements and ZTF difference
+    photometry and image fits in the linked release.
 credit:
-  observed_by: ESA Gaia/DPAC, ATLAS at Haleakalā and the Zwicky Transient Facility at Palomar via NASA/IPAC IRSA
+  observed_by: ESA Gaia/DPAC, ATLAS at Mauna Loa and Haleakalā and the Zwicky Transient Facility at Palomar
+    via NASA/IPAC IRSA
   measured_by: Survey teams and Craig Vander Galien
   found_by: Craig Vander Galien (@CraigVG)
 data:
   survey: Gaia, ATLAS and ZTF
-  release: Gaia DR4, ATLAS Haleakalā survey images, ZTF DR24 light curves and difference images
+  release: Gaia DR4 transits for four stars, ATLAS Mauna Loa and Haleakalā image measurements and ZTF difference
+    photometry and image fits in the linked release.
   usage_rules: Public archive measurements. Please credit the named surveys and archives.
 known_check:
   date: '2026-12-16'
@@ -203,20 +221,26 @@ known_check:
   - ExoFOP TOI and CTOI lists
   - Crossref RNAAS
   result: Checked 2026-12-16 UTC by identifiers and coordinates, including 15 arcsec SIMBAD, VSX, NED and ExoFOP
-    searches. No matching Skydex claim found. Guidry et al. listed J1455 as variable. VSX lists it as WD. My December
-    5 archive reports both events. Devine independently describes the J1455 Gaia dips in a December 6 release.
+    searches. No matching Skydex claim found. Guidry et al. listed J1455 as variable. VSX lists it as WD. My
+    December 5 archive reports both events. Devine independently describes the J1455 Gaia dips in a December
+    6 release. The same checks on 16 December for J0514 and J0738 returned SIMBAD white dwarf candidates. There
+    was no matching Skydex fade. OpenAlex was rate limited.
 reported_to: Craig Vander Galien, Research Notes of the AAS, submitted 2026-12-05, AAS84584. Public data release
   10.5281/zenodo.24878053. No published article located in the journal index check.
-batch_count: 2
+batch_count: 4
 ---
 
 ## Evidence
 
-A search of Gaia DR4 epoch photometry for asymmetric fading among [Gentile Fusillo et al. (2021)](https://doi.org/10.1093/mnras/stab2672) white dwarf candidates led to two ground-based tests. I compared each Gaia transit with stars in the same field of view and examined difference images at the predicted positions.
+A search of Gaia DR4 epoch photometry for asymmetric fading among [Gentile Fusillo et al. (2021)](https://doi.org/10.1093/mnras/stab2672) white dwarf candidates led to ground-based tests. I compared each Gaia transit with stars in the same field of view and examined difference images at the predicted positions.
 
 **WDJ145540.89+175351.74** (Gaia DR4 1188363918331170048). ATLAS difference imaging on 2016 April 9 places the fading 0.54 arcsec from the white dwarf. The bright neighbour 10.57 arcsec away changed by −0.009 ± 0.016 mag. A second reference stack with matched seeing gives the same sign and a depth of 0.333 ± 0.029 mag. The plot shows the star and neighbour against the sharper reference.
 
 **WDJ055851.55−144914.57** (Gaia DR4 2992629136205665152). During the later low state two ZTF difference images locate the loss 0.36 arcsec from the target. Direct r imaging shows a 37% deficit in autumn 2025. The nearby star 7.84 arcsec away has a residual below 1σ.
+
+**WDJ051455.36+421302.40** (Gaia DR4 207188917421015808). Two ATLAS orange cameras place the decrease within one arcsecond of the candidate. The nearby red star lies 4.8 arcseconds away. ATLAS observed during a gap in Gaia coverage.
+
+**WDJ073852.13−202505.20** (Gaia DR4 5715469077082604032). In a later low state, ZTF r images place the flux loss 0.54 arcsec from the candidate. The initial Gaia event is less securely localised in the ground images.
 
 ## Measured
 
@@ -224,6 +248,8 @@ A search of Gaia DR4 epoch photometry for asymmetric fading among [Gentile Fusil
 |---|---|---|
 | J1455 | 2015 Dec 31 to 2016 Jun 6, deepest visit mean 0.190 mag in G | ATLAS cyan 0.308 ± 0.026 mag on 2016 Apr 9 |
 | J0558 | 2016 Jul to 2017 Jan, deepest transit 0.463 mag in G | ZTF r 0.506 ± 0.055 mag in 2025 Sep–Oct relative to 2018–2023 |
+| J0514 | 2017–2018, deepest G transit 1.546 mag | ATLAS orange flux losses of 74% and 76% in September–October 2017 |
+| J0738 | 2018–2019, deepest G transit 0.527 mag in the supplied reduction | ZTF r repeat, 20% loss at 4.18σ |
 
 [Guidry et al. (2021), Table 5](https://doi.org/10.3847/1538-4357/abee68) listed J1455 as an unclassified variable. My [December 5 data release](https://doi.org/10.5281/zenodo.24878053) includes these measurements and the underlying analysis. [Devine (December 6)](https://doi.org/10.5281/zenodo.24904920) also identified the May–June 2016 Gaia dips in J1455. The ground images distinguish which star lost light.
 
@@ -233,11 +259,11 @@ The measurements support recurrent fading at J0558 and a separate fading episode
 
 ## Confidence
 
-The stars faded at the measured positions. J0558 remains a photometric white dwarf candidate. The physical causes are unknown.
+Vetted (checked by two independent AI reviews) for the fades. J0514, J0558 and J0738 lack spectroscopic subtypes. The physical causes are unknown.
 
 ## Left out
 
-ATLAS cyan measurements during the first J0558 episode depend on the reference season. I use Gaia for that depth. The two entries here are a selected subset of the six-source release. [Carson Olafson](https://skydex.org/gaia-dr4-5266565932888683904) reports two of the other sources, J0646 and J0954.
+ATLAS cyan measurements during the first J0558 episode depend on the reference season. I use Gaia for that depth. The four entries here are a selected subset of the six-source release. [Carson Olafson](https://skydex.org/gaia-dr4-5266565932888683904) reports the two other sources, J0646 and J0954.
 
 ## Open questions
 
@@ -245,12 +271,16 @@ Spectroscopy during a low state and simultaneous colours could distinguish obscu
 
 ## Reproduce
 
-Run `python3 findings/code/gaia-atlas-ztf-white-dwarf-fades/rebuild.py` with NumPy. Positive magnitude changes mean fading. The script compares Gaia transits and visits, reads the ATLAS target and comparison photometry, and recomputes the ZTF r change with weights capped at three times the median per interval. It takes the larger of the propagated and night-bootstrap errors. The full image reductions are in the linked release.
+Run `python3 findings/code/gaia-atlas-ztf-white-dwarf-fades/rebuild.py` with NumPy. Positive magnitude changes mean fading. The script compares Gaia transits and visits, reads the ATLAS target and comparison photometry, and recomputes the ZTF r change with weights capped at three times the median per interval. It takes the larger of the propagated and night-bootstrap errors. For J0514 and J0738 it calculates fractional flux loss, significance and angular offset from the fitted image contrasts and centroid offsets. The 0.527 mag peak uses the supplied local baseline. The December note quotes 0.524 mag with its comparison correction. The full image reductions are in the linked release.
 
 ## AI disclosure
 
 Anthropic Claude Opus 5.5 planned the analysis. Google Gemini (Gemini 4 Neon) and OpenAI Codex (GPT-6.2-astra) wrote search and image-reduction code and checked each other’s measurements. OpenAI Codex (GPT-6.3-astra) refreshed the literature search and prepared the entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
 
+## Image credits
+
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=223.920379&dec=17.897761&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Corrections
 
-None at posting.
+2026-12-16 · Added images of the field and measurements. Added J0514 and J0738 from the same six-source release, their transit and image-fit tables, and an expanded rebuild script. The original measurements are unchanged.

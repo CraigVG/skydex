@@ -12,9 +12,16 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: solar-orbit
 images:
-  cutout: null
+  figure: findings/assets/mpc-isolated-tracklet-links-dec-2026/figure.png
   survey: auto
-  fov_arcsec: 50
+  cutout: findings/assets/mpc-isolated-tracklet-links-dec-2026/cutout.webp
+  cutout_label: P22rhxk · DECam 2014-08-29 g · N up, E left
+  crosshair: true
+  fov_arcsec: 18
+  scale_label: 18″ field
+  figure_caption: P22rhxk at the centre of the field. Dark Energy Survey, DECam, CTIO Blanco, programme 2012B-0001
+    via the NOIRLab Astro Data Archive. Exposure 352802, S3. This independent check lies outside the identification
+    packet. The plot shows the submitted Catalina and Pan-STARRS tracklets.
 coords:
   ra_deg: 79.81008333333332
   dec_deg: 19.595888888888886
@@ -206,4 +213,4 @@ AI tools carried out the search, wrote code and checked the results under Craig 
 
 ## Corrections
 
-None at submission.
+2026-12-16 · Added images of the field and measurements. The reported data and conclusions are unchanged.

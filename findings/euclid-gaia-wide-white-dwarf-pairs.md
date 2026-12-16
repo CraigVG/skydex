@@ -12,9 +12,16 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: data-plot
 images:
-  cutout: null
+  figure: findings/assets/euclid-gaia-wide-white-dwarf-pairs/figure.png
   survey: auto
-  fov_arcsec: 50
+  cutout: findings/assets/euclid-gaia-wide-white-dwarf-pairs/field.jpg
+  cutout_label: Legacy Surveys DR10 · north up, east left
+  crosshair: false
+  fov_arcsec: 51.2
+  scale_label: 51.2″ field
+  figure_caption: Gaia primary motions compared with the motion of faint sources measured from Euclid and earlier
+    ground images. The line marks equal motion. Field for context only. Legacy Surveys / D. Lang (Perimeter
+    Institute) (CC BY 4.0).
 coords:
   ra_deg: 66.13025
   dec_deg: -54.92783333333333
@@ -160,6 +167,10 @@ Run `python3 findings/code/euclid-gaia-wide-white-dwarf-pairs/rebuild.py` from t
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
 
+## Image credits
+
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=66.13025&dec=-54.92783333333333&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Corrections
 
-None at submission.
+2026-12-16 · Added images of the field and measurements. The reported data and conclusions are unchanged.
