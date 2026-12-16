@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: data-plot
 images:
-  figure: findings/assets/euclid-gaia-wide-white-dwarf-pairs/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/euclid-gaia-wide-white-dwarf-pairs/figure.png
   survey: auto
-  cutout: findings/assets/euclid-gaia-wide-white-dwarf-pairs/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/euclid-gaia-wide-white-dwarf-pairs/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -139,7 +139,11 @@ I compared the motions of faint Euclid sources with those of 7,618 Gaia primarie
 
 At the original 15-pair cutoff, shifted positions gave 0.19 expected chance pairs per search, rotated motions 0.99 and local shuffles 1.03. These controls probe different errors. They give no individual probability for a given pair.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=66.13025&dec=-54.92783333333333&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/euclid-gaia-wide-white-dwarf-pairs/figure.png). Gaia primary motions compared with the motion of faint sources measured from Euclid and earlier ground images. The line marks equal motion.
 
 The [data release](https://doi.org/10.5281/zenodo.25269728) contains the full sample and exclusions. The attached catalogue gives positions by source name, separations in arcseconds, Gaia parallaxes in milliarcseconds, east and north motions and per-axis errors in milliarcseconds per year. The graph shows both motion components for each primary and faint source.
 
@@ -166,10 +170,6 @@ Run `python3 findings/code/euclid-gaia-wide-white-dwarf-pairs/rebuild.py` from t
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=66.13025&dec=-54.92783333333333&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 

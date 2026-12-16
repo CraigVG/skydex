@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-06'
 viewer: data-plot
 images:
-  figure: findings/assets/wdj0850-5625-eclipse/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/wdj0850-5625-eclipse/figure.png
   survey: auto
-  cutout: findings/assets/wdj0850-5625-eclipse/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/wdj0850-5625-eclipse/field.jpg
   cutout_label: unWISE · north up, east left
   crosshair: false
   fov_arcsec: 204.8
@@ -189,7 +189,11 @@ Two faint Gaia G transits led to a search for eclipses. The timing from Gaia and
 
 Two 30-second Blanco DECam r exposures on 2019 January 13 locate the eclipse. Their separation was 13.3 minutes. After matching the point spread functions and calibrating against 21 stars, the residual light was 4.13 ± 0.69% of the initial flux. The difference centroid lies 0.023 arcsec from the propagated Gaia position. A variable 10.5 arcsec away stayed constant.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=132.69710166541404&dec=-56.423404142082006&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/wdj0850-5625-eclipse/figure.png). TESS flux loss around the predicted eclipse minimum. Each bin spans three minutes.
 
 The joint TESS and ATLAS primary minimum is BJD (TCB) = 2460032.11815(42) + 0.90952594(80) E for integer cycle E. Parentheses give formal uncertainties on the final digits. The 200-second TESS data suggest about 17 minutes between first and last contact. The graph tests an earlier prediction from Gaia and ATLAS, before the TESS timing fit.
 
@@ -218,10 +222,6 @@ Radial velocities and resolved ingress and egress would test the component masse
 ## AI disclosure
 
 Anthropic Claude Opus 5.5 planned the analysis. OpenAI Codex (GPT-6.2-astra) wrote and ran the search and photometry code. Google Gemini (Gemini 4 Neon) independently reduced the images and checked the literature. OpenAI Codex (GPT-6.3-astra) checked prior reports and prepared the entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=132.69710166541404&dec=-56.423404142082006&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 

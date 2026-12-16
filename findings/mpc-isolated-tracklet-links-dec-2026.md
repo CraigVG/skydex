@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: solar-orbit
 images:
-  figure: findings/assets/mpc-isolated-tracklet-links-dec-2026/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/mpc-isolated-tracklet-links-dec-2026/figure.png
   survey: auto
-  cutout: findings/assets/mpc-isolated-tracklet-links-dec-2026/cutout.webp
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/mpc-isolated-tracklet-links-dec-2026/cutout.webp
   cutout_label: P22rhxk · DECam 2014-08-29 g · N up, E left
   crosshair: true
   fov_arcsec: 18
@@ -184,6 +184,10 @@ reported_to: Submitted to the MPC on 15–16 December 2026. The MPC decides desi
 I fitted candidate tracklets together, tested omitted nights and compared against known and poorly constrained orbits. A control field of known asteroids yielded no mixed identities in 541 recovered links for one search pass. The control field has a different population from the isolated file. A batch-wide false-link rate is unknown.
 
 ## Measured
+
+[Open the astrometry plot](https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/mpc-isolated-tracklet-links-dec-2026/figure.png)
+
+P22rhxk at the centre of the field. Dark Energy Survey, DECam, CTIO Blanco, programme 2012B-0001 via the NOIRLab Astro Data Archive. Exposure 352802, S3. This independent check lies outside the identification packet. The plot shows the submitted Catalina and Pan-STARRS tracklets.
 
 The catalogue lists one row per proposed identification. The astrometry table contains the published tracklet measurements. These belong to their observers. The [December release](https://doi.org/10.5281/zenodo.25270138) lists the first 15 groupings. The H501199 proposal followed that deposit at 05:40:32 UTC on 16 December. The MPC acknowledged receipt without issuing an ID.
 

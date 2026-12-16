@@ -11,9 +11,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-14'
 viewer: data-plot
 images:
-  figure: findings/assets/wdj0042-5753-rapid-modulation/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/wdj0042-5753-rapid-modulation/figure.png
   survey: auto
-  cutout: findings/assets/wdj0042-5753-rapid-modulation/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/wdj0042-5753-rapid-modulation/field.jpg
   cutout_label: unWISE · north up, east left
   crosshair: false
   fov_arcsec: 204.8
@@ -352,7 +352,11 @@ A search of 89 Gaia G transits finds a 7.793947 minute brightness cycle at this 
 
 I fitted separate zero points by ZTF object or Pan-STARRS1 filter and changed the signs of null residuals by whole observing night. At the Gaia frequency, 0 of 9,999 ZTF g trials and 21 of 9,999 Pan-STARRS1 trials equalled or exceeded the measured improvement over constant brightness. These are targeted tests. They do not give a false alarm rate for the original search.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=10.505964198970085&dec=57.89278591746497&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/wdj0042-5753-rapid-modulation/figure.png). Gaia DR4 G magnitudes folded at 7.793947 minutes. Error bars are photometric uncertainties.
 
 The Gaia semi-amplitude is 0.0996 ± 0.0048 mag. The 56 ZTF g measurements within 0.5 arcsec give 0.145 ± 0.025 mag at that frequency. The 51 Pan-STARRS1 detections give 0.103 ± 0.018 mag. The three series span 13.23 years. The plot uses Gaia G with phase zero at BMJD 58000 TDB.
 
@@ -379,10 +383,6 @@ Follow-up is welcome to test the origin of this modulation. High-speed multicolo
 ## AI disclosure
 
 Google Gemini searched the Gaia time series and examined candidate interpretations. OpenAI Codex independently refit the timing, checked archival photometry and evaluated alternatives. OpenAI Codex (GPT-6.3-astra) refreshed the searches and prepared the entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=10.505964198970085&dec=57.89278591746497&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 

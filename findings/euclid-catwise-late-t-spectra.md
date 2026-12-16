@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-05'
 viewer: data-plot
 images:
-  figure: findings/assets/euclid-catwise-late-t-spectra/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/euclid-catwise-late-t-spectra/figure.png
   survey: auto
-  cutout: findings/assets/euclid-catwise-late-t-spectra/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/euclid-catwise-late-t-spectra/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -229,7 +229,11 @@ I matched red or W1-faint CatWISE2020 sources to compact, blue J−H sources in 
 
 Euclid’s redshift pipeline assigns low-reliability galaxy solutions. For J171926 an apparent emission peak near 1.261 µm coincides with a change in contributing exposures. Its strength falls when individual exposure offsets are removed. For J050832 ten of eleven exposures list contaminating traces.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=259.85870684&dec=59.3024869&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/euclid-catwise-late-t-spectra/figure.png). Euclid DR1 NISP spectrum of J171926, normalized to its J peak.
 
 | CatWISE2020 designation | Euclid MER ID | Motion east, north (mas/yr) | Methane J ratio |
 |---|---|---|---|
@@ -261,10 +265,6 @@ Run `python3 findings/code/euclid-catwise-late-t-spectra/rebuild.py` with NumPy.
 ## AI disclosure
 
 Anthropic Claude coordinated the analysis. Google Gemini (Gemini 4 Neon) developed the search and checked the spectra and prior reports. OpenAI Codex (GPT-6.2-astra) reviewed astrometry, spectra and catalogues. OpenAI Codex (GPT-6.3-astra) refreshed the searches and prepared this entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=259.85870684&dec=59.3024869&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 

@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-05'
 viewer: data-plot
 images:
-  figure: findings/assets/gaia-atlas-ztf-white-dwarf-fades/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/gaia-atlas-ztf-white-dwarf-fades/figure.png
   survey: auto
-  cutout: findings/assets/gaia-atlas-ztf-white-dwarf-fades/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/gaia-atlas-ztf-white-dwarf-fades/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -242,7 +242,11 @@ A search of Gaia DR4 epoch photometry for asymmetric fading among [Gentile Fusil
 
 **WDJ073852.13−202505.20** (Gaia DR4 5715469077082604032). In a later low state, ZTF r images place the flux loss 0.54 arcsec from the candidate. The initial Gaia event is less securely localised in the ground images.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=223.920379&dec=17.897761&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/b02aff1c0049b0c36706e445ac49d01a61a8d8ea/findings/assets/gaia-atlas-ztf-white-dwarf-fades/figure.png). ATLAS cyan photometry of WDJ1455 and a comparison star. Positive depth means fading.
 
 | Source | Sampled Gaia fading | Ground measurement |
 |---|---|---|
@@ -276,10 +280,6 @@ Run `python3 findings/code/gaia-atlas-ztf-white-dwarf-fades/rebuild.py` with Num
 ## AI disclosure
 
 Anthropic Claude Opus 5.5 planned the analysis. Google Gemini (Gemini 4 Neon) and OpenAI Codex (GPT-6.2-astra) wrote search and image-reduction code and checked each other’s measurements. OpenAI Codex (GPT-6.3-astra) refreshed the literature search and prepared the entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=223.920379&dec=17.897761&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
