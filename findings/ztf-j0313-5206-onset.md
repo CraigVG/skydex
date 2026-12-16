@@ -10,11 +10,11 @@ kind: white-dwarf-fading
 moving: false
 discoverer: Sehaj Hitesh Chawla (@sehajchawla), Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-13'
-viewer: data-plot
+viewer: figure
 images:
-  figure: findings/assets/ztf-j0313-5206-onset/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/282689283e9f6fe99ac6e9a48e9d9de6e22359ce/findings/assets/ztf-j0313-5206-onset/figure.png
   survey: auto
-  cutout: findings/assets/ztf-j0313-5206-onset/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/282689283e9f6fe99ac6e9a48e9d9de6e22359ce/findings/assets/ztf-j0313-5206-onset/field.jpg
   cutout_label: unWISE · north up, east left
   crosshair: false
   fov_arcsec: 204.8
@@ -464,6 +464,8 @@ reported_to: Chawla and Vander Galien, [public data and code, 13 December 2026](
 
 Sehaj Hitesh Chawla led [the analysis with Craig Vander Galien](https://doi.org/10.5281/zenodo.25173126). [Van Roestel et al.](https://arxiv.org/abs/2609.08923) described the main obscuration. The joint release examines its onset using Gaia, ZTF and ATLAS. The short dip on 16 December is absent from comparison stars.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=48.2523139&dec=52.1128181&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
 
 The authors report a rise in brightness of about 12% within 33 minutes on 16 December. A dense sequence on 19 December was comparatively flat. On 25–29 December, 29 Gaia transits had median relative flux 0.88. The figure shows only the two dense public ZTF r sequences. Two isolated later measurements on 16 December lie outside the first 33-minute run.
@@ -491,10 +493,6 @@ Run `python3 findings/code/ztf-j0313-5206-onset/rebuild.py` from the repository 
 ## AI disclosure
 
 OpenAI Codex extracted the two public time series, checked the summary and prepared this Skydex entry for Craig Vander Galien. See the authors’ release for the analysis and review log.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=48.2523139&dec=52.1128181&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
