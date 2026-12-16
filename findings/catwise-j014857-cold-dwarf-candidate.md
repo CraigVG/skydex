@@ -11,9 +11,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-05'
 viewer: data-plot
 images:
-  figure: findings/assets/catwise-j014857-cold-dwarf-candidate/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/88bc8736683b8cb9fdc98c494057944393b96ad1/findings/assets/catwise-j014857-cold-dwarf-candidate/figure.png
   survey: auto
-  cutout: findings/assets/catwise-j014857-cold-dwarf-candidate/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/88bc8736683b8cb9fdc98c494057944393b96ad1/findings/assets/catwise-j014857-cold-dwarf-candidate/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -92,7 +92,11 @@ reported_to: '[Three-source note and data](https://doi.org/10.5281/zenodo.248850
 
 The Euclid Y, J and H detections coincide. VIS is consistent with the background. The CatWISE position differs from Euclid in the same general direction as the catalogue motion predicts. Independent W2 epoch fits have large errors.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=27.24178338&dec=-50.86758579&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/88bc8736683b8cb9fdc98c494057944393b96ad1/findings/assets/catwise-j014857-cold-dwarf-candidate/figure.png). Euclid VIS and infrared aperture flux densities for the candidate. The VIS point is consistent with zero.
 
 The offset is 4.01 arcsec in 9.57 years. The motion components are about +418 east and −30 north in mas per year. J − H is −0.64 AB. W1 − W2 is 1.80 on the Vega scale.
 
@@ -119,10 +123,6 @@ Run `python3 findings/code/catwise-j014857-cold-dwarf-candidate/rebuild.py` from
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=27.24178338&dec=-50.86758579&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
