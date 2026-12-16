@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-16'
 viewer: solar-orbit
 images:
-  figure: findings/assets/archival-precovery-positions-dec-2026/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/5369bbe6b0594a32866ef5ebd36e7c9b2488b006/findings/assets/archival-precovery-positions-dec-2026/figure.png
   survey: auto
-  cutout: findings/assets/archival-precovery-positions-dec-2026/cutout.webp
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/5369bbe6b0594a32866ef5ebd36e7c9b2488b006/findings/assets/archival-precovery-positions-dec-2026/cutout.webp
   cutout_label: 2021 XC2 · DECam 2021-12-01 g · N up, E left
   crosshair: true
   fov_arcsec: 18
@@ -453,6 +453,10 @@ reported_to: Submitted to the MPC on 15–16 December 2026. The MPC decides desi
 I compared the measured positions with known orbits and checked for already reported observations at the same station, time and position. The check used a 120-second and 15-arcsecond window. Separate image and orbit checks preceded submission. A batch-wide false-association rate has not been measured.
 
 ## Measured
+
+[Open the astrometry plot](https://raw.githubusercontent.com/CraigVG/skydex/5369bbe6b0594a32866ef5ebd36e7c9b2488b006/findings/assets/archival-precovery-positions-dec-2026/figure.png)
+
+2021 XC2 at the centre of the field. DECam, CTIO Blanco, programme 2021A-0275, Monika Soraisam via the NOIRLab Astro Data Archive. Exposure 1056006, S24. The plot compares g and i positions about 79 seconds apart.
 
 The [submitted files](https://doi.org/10.5281/zenodo.25270138) contain 156 positions for 61 known objects. The MPC took 147 positions for 58 objects into processing. The SDSS file for 2006 DN, 2008 TS10 and 2009 WX6 failed format ingestion. I retain those nine measurements with a failure flag in the catalogue.
 
