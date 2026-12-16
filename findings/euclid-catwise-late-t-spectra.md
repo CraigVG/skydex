@@ -1,6 +1,6 @@
 ---
 id: euclid-catwise-late-t-spectra
-name: Two moving CatWISE sources with late-T spectra
+name: CWISE J171926.14+591806.9
 short_description: Euclid sees methane absorption in two moving brown dwarf candidates
 claim: The Euclid spectra of CWISE J171926.14+591806.9 and J050832.43−464044.4 show late-T-like absorption at the
   positions of two moving infrared sources.
