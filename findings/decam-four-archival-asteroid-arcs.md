@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: solar-orbit
 images:
-  figure: findings/assets/decam-four-archival-asteroid-arcs/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/1ec1a3d6d5c86cf7c1f2fcac50654adec4988396/findings/assets/decam-four-archival-asteroid-arcs/figure.png
   survey: auto
-  cutout: findings/assets/decam-four-archival-asteroid-arcs/cutout.webp
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/1ec1a3d6d5c86cf7c1f2fcac50654adec4988396/findings/assets/decam-four-archival-asteroid-arcs/cutout.webp
   cutout_label: H500687 · DECam 2018-09-05 g · N up, E left
   crosshair: true
   fov_arcsec: 18
@@ -110,6 +110,10 @@ reported_to: Submitted to the MPC on 15–16 December 2026. The MPC decides desi
 Separate image reductions and fits support the tracks. T000 was recovered on two additional nights. CVG22A1 has only five hours of submitted data. CVG14B appears on three nights. For H500687, the joint fit links DECam to Subaru. Fitting only the seven submitted DECam positions would not establish that link.
 
 ## Measured
+
+[Open the astrometry plot](https://raw.githubusercontent.com/CraigVG/skydex/1ec1a3d6d5c86cf7c1f2fcac50654adec4988396/findings/assets/decam-four-archival-asteroid-arcs/figure.png)
+
+H500687 at the centre of the field. DECam, CTIO Blanco, programme 2014B-0404 via the NOIRLab Astro Data Archive. Exposure 768978, S28. This later measurement was used in the combined fit. Only the 2015 DECam positions shown in the plot are in the submitted packet.
 
 The [December release](https://doi.org/10.5281/zenodo.25270138) includes the MPC packets. The companion table preserves their station codes, UTC times and positions. It has 9 T000, 12 CVG22A1, 7 H500687 and 14 CVG14B measurements. Positional errors are in arcseconds.
 
