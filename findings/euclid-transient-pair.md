@@ -11,9 +11,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: data-plot
 images:
-  figure: findings/assets/euclid-transient-pair/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/7834a9ed850c40f321e52cf4bd8ce86e60ebfb5a/findings/assets/euclid-transient-pair/figure.png
   survey: auto
-  cutout: findings/assets/euclid-transient-pair/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/7834a9ed850c40f321e52cf4bd8ce86e60ebfb5a/findings/assets/euclid-transient-pair/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -98,7 +98,11 @@ reported_to: No TNS submission.
 
 I compared matched Euclid exposures using reference stars present at both visits. DECam detected sr2_077 in N395 only 0.15 arcsec from the Euclid position 7.87 hours before the first VIS midpoint. The second source has a nearby galaxy 3.6 arcsec away, with a substantial chance of coincidence.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=19.2502725&dec=-52.8563312&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/7834a9ed850c40f321e52cf4bd8ce86e60ebfb5a/findings/assets/euclid-transient-pair/figure.png). Euclid DR1 VIS changes under different selections of the same exposures. Positive values indicate fading. The field shows the position of sr2_077.
 
 At 19.2502725°, −52.8563312°, sr2_077 brightened by 0.228 mag in 1.945 days in the clean short exposures. At 66.7446414°, −35.8102764°, sr2_073 faded by 1.728 mag in 193.503 days in the clean long exposures. The graph compares alternate reductions, which share the same visits.
 
@@ -125,10 +129,6 @@ Run `python3 findings/code/euclid-transient-pair/rebuild.py` from the repository
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=19.2502725&dec=-52.8563312&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
