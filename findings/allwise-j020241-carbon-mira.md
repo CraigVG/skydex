@@ -9,11 +9,11 @@ kind: carbon-mira-variable
 moving: false
 discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
-viewer: data-plot
+viewer: figure
 images:
-  figure: findings/assets/allwise-j020241-carbon-mira/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/625221116ab685c2910205f521b251e2829a5c5b/findings/assets/allwise-j020241-carbon-mira/figure.png
   survey: auto
-  cutout: findings/assets/allwise-j020241-carbon-mira/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/625221116ab685c2910205f521b251e2829a5c5b/findings/assets/allwise-j020241-carbon-mira/field.jpg
   cutout_label: unWISE · north up, east left
   crosshair: false
   fov_arcsec: 204.8
@@ -219,6 +219,8 @@ reported_to: not yet
 
 The sharp onset of absorption near 3 µm and the trough near 3.8 µm recur in two SPHEREx visits. I tested 445 ISO SWS templates with the same continuum freedom and an optional water-ice term for every class. The best carbon spectra fit better than the best alternatives by 94 and 145 in χ². The distinction weakens greatly if the 2.40–2.88 µm continuum is removed. These differences compare models with correlated errors and are not detection significances.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=30.6728637&dec=-76.5908996&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
 
 Twenty-one visits per band in NEOWISE W1 and W2 give a best sinusoidal period of 325.75 days. The half-year sampling also admits a 413-day peak. The two periods predict opposite directions of brightness change within each SPHEREx visit. Detector 4 repeat measurements less than 0.004 µm apart and more than three days apart faded in 16 of 16 pairs in the first visit and brightened in 15 of 15 in the second. Only the shorter period gets both signs right. Some pairs share exposures.
@@ -246,10 +248,6 @@ Run `python3 findings/code/allwise-j020241-carbon-mira/rebuild.py` with NumPy. I
 ## AI disclosure
 
 Google Gemini selected the source and tested the carbon interpretation. OpenAI Codex independently extracted SPHEREx photometry. Anthropic Claude Opus 5.5 refit the spectra and checked the period ambiguity. OpenAI Codex (GPT-6.3-astra) checked the literature and prepared this entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=30.6728637&dec=-76.5908996&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
