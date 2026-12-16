@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-05'
 viewer: data-plot
 images:
-  figure: findings/assets/tyc-3798-1630-1-archival-velocities/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/096b175842d2b4ee6680e09dda90f198a547993b/findings/assets/tyc-3798-1630-1-archival-velocities/figure.png
   survey: auto
-  cutout: findings/assets/tyc-3798-1630-1-archival-velocities/field.jpg
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/096b175842d2b4ee6680e09dda90f198a547993b/findings/assets/tyc-3798-1630-1-archival-velocities/field.jpg
   cutout_label: Legacy Surveys DR10 · north up, east left
   crosshair: false
   fov_arcsec: 51.2
@@ -110,7 +110,11 @@ reported_to: '[Data and code, 16 December 2026](https://doi.org/10.5281/zenodo.2
 
 Gaia published the orbit. [Ricardo Pinho’s catalogue](https://doi.org/10.5281/zenodo.24962371) includes this system in its faint-companion screen. I checked its radial velocity curve against two APOGEE, two low-resolution LAMOST and five medium-resolution LAMOST nights. The final DR12 night was added after the initial comparison.
 
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=132.369873&dec=54.21873&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Measured
+
+[Open the full plot](https://raw.githubusercontent.com/CraigVG/skydex/096b175842d2b4ee6680e09dda90f198a547993b/findings/assets/tyc-3798-1630-1-archival-velocities/figure.png). APOGEE and LAMOST velocities folded on the Gaia DR4 period. The instruments have separate velocity zero points.
 
 On MJD 60389 LAMOST measured −50.56 ± 0.87 km/s. Gaia’s eccentric orbit predicts −50.61 km/s. The table adds an instrumental floor to the quoted measurement uncertainty. The graph folds the velocities at the Gaia period. Each instrument has a separate velocity zero point.
 
@@ -137,10 +141,6 @@ Run `python3 findings/code/tyc-3798-1630-1-archival-velocities/rebuild.py` from 
 ## AI disclosure
 
 AI tools carried out the search, wrote code and checked the results under Craig Vander Galien’s direction. A different model reviewed the analysis. OpenAI Codex prepared this entry. These checks are internal and do not establish independent observational confirmation.
-
-## Image credits
-
-[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=132.369873&dec=54.21873&pixscale=0.1&size=512&layer=ls-dr10) · [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
 
 ## Corrections
 
