@@ -11,9 +11,15 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-15'
 viewer: data-plot
 images:
-  cutout: null
+  figure: findings/assets/allwise-j020241-carbon-mira/figure.png
   survey: auto
-  fov_arcsec: 40
+  cutout: findings/assets/allwise-j020241-carbon-mira/field.jpg
+  cutout_label: unWISE · north up, east left
+  crosshair: false
+  fov_arcsec: 204.8
+  scale_label: 204.8″ field
+  figure_caption: NEOWISE W1 and W2 visits folded on a 325.75-day cycle. Smaller magnitudes indicate brighter
+    light. Field for context only. unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute) (CC BY 4.0).
 coords:
   ra_deg: 30.6728637
   dec_deg: -76.5908996
@@ -241,6 +247,10 @@ Run `python3 findings/code/allwise-j020241-carbon-mira/rebuild.py` with NumPy. I
 
 Google Gemini selected the source and tested the carbon interpretation. OpenAI Codex independently extracted SPHEREx photometry. Anthropic Claude Opus 5.5 refit the spectra and checked the period ambiguity. OpenAI Codex (GPT-6.3-astra) checked the literature and prepared this entry and reproduction code. Craig Vander Galien takes responsibility for the analysis and text.
 
+## Image credits
+
+[Sky field](https://www.legacysurvey.org/viewer/jpeg-cutout?ra=30.6728637&dec=-76.5908996&pixscale=0.4&size=512&layer=unwise-neo7) · [unWISE / NASA/JPL-Caltech / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). North is up and east is left. The survey mosaic provides context only. The plotted data test the claim.
+
 ## Corrections
 
-None at posting.
+2026-12-16 · Added images of the field and measurements. The reported data and conclusions are unchanged.
