@@ -11,9 +11,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-07'
 viewer: solar-orbit
 images:
-  figure: findings/assets/euclid-two-known-object-recoveries/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/96eab5685f5b64a7c4a0c16dfad1eb101a2bcc61/findings/assets/euclid-two-known-object-recoveries/figure.png
   survey: auto
-  cutout: findings/assets/euclid-two-known-object-recoveries/cutout.webp
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/96eab5685f5b64a7c4a0c16dfad1eb101a2bcc61/findings/assets/euclid-two-known-object-recoveries/cutout.webp
   cutout_label: 2016 OT17 · Euclid VIS 2023-12-23 · N up, E left
   crosshair: true
   fov_arcsec: 6
@@ -86,6 +86,10 @@ reported_to: '[Measurements, 16 December 2026](https://doi.org/10.5281/zenodo.25
 I compared the motion against known orbits, allowed for the spacecraft position and independently measured the individual exposures against Gaia stars. Fitting the historical positions and only the first Euclid position predicted the remaining VIS detections. The old arcs alone leave large uncertainties.
 
 ## Measured
+
+[Open the astrometry plot](https://raw.githubusercontent.com/CraigVG/skydex/96eab5685f5b64a7c4a0c16dfad1eb101a2bcc61/findings/assets/euclid-two-known-object-recoveries/figure.png)
+
+2016 OT17 at the centre of the first exposure. ESA Euclid DR1 VIS, observation 66204 via NASA/IPAC IRSA. The points trace the two objects relative to their separate first detections.
 
 The ten positions for 2016 OT17 span 4.743 arcsec on 23–24 December 2023. The eight for 2019 VF72 span 10.637 arcsec on 28 December 2023. The first and last timestamps would span 3,083.74 days and 1,518.44 days respectively, up from 382.98 and 56.98 days.
 
