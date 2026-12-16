@@ -12,9 +12,9 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-07'
 viewer: solar-orbit
 images:
-  figure: findings/assets/decam-september-2021-trail/figure.png
+  figure: https://raw.githubusercontent.com/CraigVG/skydex/84cd0531028c769717f18eb65372944a6571a2c5/findings/assets/decam-september-2021-trail/figure.png
   survey: auto
-  cutout: findings/assets/decam-september-2021-trail/cutout.webp
+  cutout: https://raw.githubusercontent.com/CraigVG/skydex/84cd0531028c769717f18eb65372944a6571a2c5/findings/assets/decam-september-2021-trail/cutout.webp
   cutout_label: DECam VR 2021-09-06 · N up, E left
   crosshair: true
   fov_arcsec: 18
@@ -191,6 +191,10 @@ reported_to: '[Measurements, 16 December 2026](https://doi.org/10.5281/zenodo.25
 I fitted trails against Gaia-calibrated images as the source crossed from S11 to S5. Templates from other exposures gave a median signal-to-noise ratio of 0.17 at the corresponding positions. A detector defect would not explain the track across detectors.
 
 ## Measured
+
+[Open the astrometry plot](https://raw.githubusercontent.com/CraigVG/skydex/84cd0531028c769717f18eb65372944a6571a2c5/findings/assets/decam-september-2021-trail/figure.png)
+
+DECam exposure 1029427, S11. Blanco at CTIO, programme 2019A-0337 via the NOIRLab Astro Data Archive. The plot shows the southward motion in the 38 retained frames.
 
 The 38 retained centroids span 02:36 to 04:40 UTC and give a mean apparent rate of 231.3 arcseconds per hour.
 
