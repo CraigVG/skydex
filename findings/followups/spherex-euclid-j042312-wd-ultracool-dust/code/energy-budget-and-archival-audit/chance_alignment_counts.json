@@ -1,0 +1,36 @@
+{
+  "n_trials_euclid_clean_wds": 13369,
+  "radii_arcsec": {
+    "r_1d_2sigma": 0.251,
+    "r_2x_quadrature": 0.353,
+    "r_unwise_w1_sep": 0.403
+  },
+  "irsa_catwise2020_ab00_counts": {
+    "note": "Exact IRSA TAP catwise_2020 counts centered on (65.802979, -43.163458) with ab_flags='00', comparing static (w1mpro, w2mpro) and motion-fit (w1mpro_pm, w2mpro_pm) photometry.",
+    "r1p0deg_w2le15p55": {
+      "radius_deg": 1.0,
+      "static_col_ge_1p30": 56,
+      "pm_col_ge_1p30": 52,
+      "static_col_ge_0p80": 256,
+      "pm_col_ge_0p80": 250,
+      "static_col_ge_0p25": 1673,
+      "pm_col_ge_0p25": 1617
+    },
+    "r0p5deg_w2le16p50": {
+      "radius_deg": 0.5,
+      "static_col_ge_1p30": 41,
+      "pm_col_ge_1p30": 35,
+      "static_col_ge_0p80": 421,
+      "pm_col_ge_0p80": 411,
+      "static_col_ge_0p25": 2399,
+      "pm_col_ge_0p25": 2339
+    }
+  },
+  "assef2018_r90_1deg": {
+    "note": "VizieR J/ApJS/234/23/r90cat within 1.0 deg of target plus catalog SigPix local density at WISEA J042312.73-430948.5.",
+    "radius_deg": 1.0,
+    "count": 404,
+    "rho_deg2": 128.59719401825143,
+    "catalog_sigpix_deg2": 148.0
+  }
+}

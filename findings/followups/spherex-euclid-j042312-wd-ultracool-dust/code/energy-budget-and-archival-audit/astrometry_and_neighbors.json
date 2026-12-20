@@ -1,0 +1,242 @@
+{
+  "gaia_dr4": {
+    "source_id": "4839381854199347328",
+    "epoch_yr": 2017.5,
+    "ra_deg": 65.80297863528469,
+    "dec_deg": -43.16345799274541,
+    "parallax_mas": 2.8004,
+    "parallax_err_mas": 0.3033,
+    "pmra_masyr": -3.829,
+    "pmra_err_masyr": 0.173,
+    "pmdec_masyr": -24.603,
+    "pmdec_err_masyr": 0.202,
+    "ruwe": 0.9861,
+    "g_mag": 20.2622,
+    "bp_mag": 20.4923,
+    "rp_mag": 20.0591,
+    "phot_g_n_obs": 625,
+    "phot_g_mean_flux_over_error": 281.8336,
+    "phot_variable_flag": "POSSIBLE",
+    "nss_two_body_orbit_rows": 0,
+    "nss_acceleration_astro_rows": 0,
+    "qso_candidates_rows": 0
+  },
+  "galex_ais": {
+    "objid": "6385622915363111631",
+    "phid": "6385622915362062336",
+    "name": "GALEX J042312.6-430949",
+    "nuv_mag_ab": 20.7687,
+    "nuv_err_ab": 0.2646,
+    "nuv_exp_s": 104.0,
+    "fuv_exp_s": 104.0,
+    "fuv_mag_ab": null,
+    "nerr_as": 0.9,
+    "nafl": 0,
+    "nexf": 0,
+    "ebv_sfd": 0.0193,
+    "ebv_sf11_adopted": 0.0166,
+    "sep_gaia2017_5_as": 1.452,
+    "sep_dualband_2003_2009_as": [1.600, 1.728]
+  },
+  "vhs_dr5": {
+    "src_id": "472574997386",
+    "name": "VHS J042312.71-430948.5",
+    "frame_id": "472446403569",
+    "j_mjd": 56667.231957,
+    "j_epoch_yr": 2014.025,
+    "jap3_vega": 19.0282,
+    "e_jap3": 0.0962,
+    "japc3_vega_uncorrected": 19.3433,
+    "p_star": 0.9,
+    "sep_gaia_prop_as": 0.16,
+    "sep_gaia2017_5_as": 0.073,
+    "next_vhs_source_as": 17.87,
+    "ks_detected_at_target": false,
+    "same_frameset_ks_rows": 90,
+    "same_frameset_ks_mjd_range": [56667.2219, 56667.2224]
+  },
+  "euclid_mer_catalog": {
+    "tile_index": 102026584,
+    "object_id": "-658029685431635110",
+    "ra_deg": 65.80296851252392,
+    "dec_deg": -43.16351108333564,
+    "offset_vs_gaia2017_5_mas": [-26.6, -191.1],
+    "point_like_prob": 0.9673,
+    "ellipticity": 0.019,
+    "spurious_flag": 0,
+    "deblended_flag": 1,
+    "det_quality_flag": 2
+  },
+  "euclid_2d_gaussian_vs_gaia2017_5": {
+    "observation_window_utc": ["2025-02-09", "2025-02-12"],
+    "reference_observation_utc": "2025-02-10",
+    "swarp_processing_date_utc": "2025-08-11",
+    "epoch_yr": 2025.112,
+    "baseline_yr_from_gaia2017_5": 7.612,
+    "baseline_yr_from_vhs_j": 11.087,
+    "gaia_pred_mas": [
+      -29.1,
+      -187.3
+    ],
+    "vis": {
+      "dra_mas": -28.9,
+      "ddec_mas": -183.9,
+      "err_mas": 1.4,
+      "fwhm_maj_as": 0.208,
+      "fwhm_min_as": 0.2
+    },
+    "nir_y": {
+      "dra_mas": -22.9,
+      "ddec_mas": -198.7,
+      "err_mas": 2.8,
+      "fwhm_maj_as": 0.557,
+      "fwhm_min_as": 0.43
+    },
+    "nir_j": {
+      "dra_mas": -27.6,
+      "ddec_mas": -193.4,
+      "err_mas": 2.6,
+      "fwhm_maj_as": 0.506,
+      "fwhm_min_as": 0.474
+    },
+    "nir_h": {
+      "dra_mas": -18.1,
+      "ddec_mas": -215.5,
+      "err_mas": 3.6,
+      "fwhm_maj_as": 0.582,
+      "fwhm_min_as": 0.463
+    }
+  },
+  "wise_catalog_epochs": {
+    "AllWISE": {
+      "epoch_yr": 2010.5,
+      "ra_deg": 65.8030726,
+      "dec_deg": -43.163495,
+      "eeMaj_mas": 159.4,
+      "eeMin_mas": 146.4,
+      "eePA_deg": 151.3,
+      "nb": 1
+    },
+    "CatWISE2020": {
+      "epoch_yr": 2015.46,
+      "ra_deg": 65.8029923,
+      "dec_deg": -43.1634564,
+      "sigra_mas": 125.3,
+      "sigdec_mas": 124.1,
+      "pmra_irsa_masyr": -66.9,
+      "pmdec_irsa_masyr": 48.3,
+      "pmra_vizier_masyr": -77.7,
+      "pmdec_vizier_masyr": 43.2,
+      "sigpmra_masyr": 42.1,
+      "sigpmdec_masyr": 41.5
+    },
+    "unWISE_0665": {
+      "epoch_yr": 2015.0,
+      "ra_deg": 65.8030573,
+      "dec_deg": -43.1635542,
+      "e_x1_mas": 151.3,
+      "e_x2_mas": 167.8,
+      "w2_minus_w1_dN_mas": 357.5,
+      "w2_minus_w1_dW_mas": 250.3,
+      "fFW1": 0.9054,
+      "fFW2": 0.9812
+    },
+    "unWISE_0667": {
+      "epoch_yr": 2015.0,
+      "ra_deg": 65.8030339,
+      "dec_deg": -43.1635434,
+      "e_x1_mas": 151.3,
+      "e_x2_mas": 167.8,
+      "w2_minus_w1_dN_mas": 313.5,
+      "w2_minus_w1_dW_mas": 206.3,
+      "fFW1": 0.9085,
+      "fFW2": 0.981,
+      "note": "Overlapping tile sharing exposures with 0665m440; zero field calibrators in 15 arcmin cone"
+    },
+    "VHS_DR5_J": {
+      "epoch_yr": 2014.025,
+      "ra_deg": 65.802967,
+      "dec_deg": -43.163477
+    }
+  },
+  "wise_field_calibrations_15arcmin": {
+    "AllWISE": {
+      "n_cal": 24,
+      "med_dra_mas": -7.5,
+      "med_ddec_mas": -28.3,
+      "std_dra_mas": 170.9,
+      "std_ddec_mas": 177.0
+    },
+    "CatWISE2020": {
+      "n_cal": 13,
+      "med_dra_mas": 4.8,
+      "med_ddec_mas": -28.0,
+      "std_dra_mas": 63.2,
+      "std_ddec_mas": 57.3
+    },
+    "unWISE_0665": {
+      "n_cal": 12,
+      "med_dra_mas": 13.4,
+      "med_ddec_mas": -64.6,
+      "std_dra_mas": 45.7,
+      "std_ddec_mas": 85.9,
+      "w2_minus_w1_dN_med_mas": 31.6,
+      "w2_minus_w1_dW_med_mas": 30.2,
+      "w2_minus_w1_dN_std_mas": 128.8,
+      "w2_minus_w1_dW_std_mas": 223.3
+    },
+    "unWISE_0667": {
+      "n_cal": 0,
+      "med_dra_mas": null,
+      "med_ddec_mas": null,
+      "std_dra_mas": null,
+      "std_ddec_mas": null
+    }
+  },
+  "euclid_red_neighbors": [
+    {
+      "object_id": "-658031085431637749",
+      "sep_from_gaia2017_5_as": 1.19,
+      "sep_from_euclid2025_112_as": 1.02,
+      "ra_deg": 65.80310857,
+      "dec_deg": -43.16377495,
+      "vis_ujy": 0.1,
+      "h_ujy": 0.16,
+      "spurious_flag": 1,
+      "note": "spurious_flag=1 knot near PSF wing"
+    },
+    {
+      "object_id": "-658024022431629402",
+      "sep_from_gaia2017_5_as": 2.4,
+      "sep_from_euclid2025_112_as": 2.54,
+      "ra_deg": 65.80240224,
+      "dec_deg": -43.16294025,
+      "vis_ujy": 0.14,
+      "h_ujy": 1.58,
+      "spurious_flag": 0,
+      "note": "faint red galaxy G1 (2.54 arcsec from Euclid 2025.112; 2.40 arcsec from Gaia 2017.5)"
+    },
+    {
+      "object_id": "-658046095431652609",
+      "sep_from_gaia2017_5_as": 7.78,
+      "sep_from_euclid2025_112_as": 7.63,
+      "ra_deg": 65.80460957,
+      "dec_deg": -43.16526097,
+      "vis_ujy": 0.17,
+      "h_ujy": 8.25,
+      "spurious_flag": 0,
+      "note": "red galaxy G2 inside 8.3 arcsec SPHEREx aperture (unWISE W1 entry has nmW2=0)"
+    },
+    {
+      "object_id": "-658015519431612873",
+      "sep_from_gaia2017_5_as": 8.67,
+      "sep_from_euclid2025_112_as": 8.83,
+      "ra_deg": 65.80155198,
+      "dec_deg": -43.16128734,
+      "vis_ujy": 0.12,
+      "h_ujy": 4.57,
+      "spurious_flag": 0,
+      "note": "red galaxy G3 near rim of 8.3 arcsec SPHEREx aperture (unWISE W1 entry has nmW2=0)"
+    }
+  ]
+}
