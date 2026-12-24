@@ -1,0 +1,4 @@
+date_ut,filter,our_fit_ab,dolphot_ab,empirical_psf_ab,note
+2004-06-05,F814W,24.00 +/- 0.08,23.88 +/- 0.08,24.08 +/- 0.21,our value is an aperture measurement
+2019-05-28,F814W,24.21,24.21 +/- 0.02,24.33 +/- 0.03,single frames 24.08 to 24.64
+2020-08-14,F555W,26.46 or 26.97,26.53 +/- 0.10,26.38 +/- 0.09,two background models; fragile
