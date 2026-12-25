@@ -1,0 +1,97 @@
+sample,quantity,value,error,unit,note,rms,model,shift,scale,max_control,opposite,observed_um,rest_A
+DR5 r=0.15,F090W,24.977205,12.852231,nJy,"point-source correction, radius in arcsec",5.612248,11.342226,1.8646141,1.2488602,11.907488,2.9675382,,
+DR5 r=0.15,F115W,59.546855,18.675401,nJy,"point-source correction, radius in arcsec",12.511283,12.527805,5.1408087,2.9773427,21.51046,3.0223316,,
+DR5 r=0.15,F182M,116.91573,75.410288,nJy,"point-source correction, radius in arcsec",36.935038,56.287074,33.467994,5.8457864,63.189426,22.574716,,
+DR5 r=0.15,F200W,274.9974,76.067561,nJy,"point-source correction, radius in arcsec",33.576826,54.825244,38.262309,13.74987,57.937568,26.980803,,
+DR5 r=0.15,F210M,507.73875,78.074708,nJy,"point-source correction, radius in arcsec",37.739378,47.27134,42.335838,25.386938,60.352692,12.049327,,
+DR5 r=0.15,F277W,224.02969,76.934889,nJy,"point-source correction, radius in arcsec",23.829447,46.415065,55.419339,11.201484,46.957682,6.0237962,,
+DR5 r=0.15,210-182,390.82302,29.612225,nJy,"point-source correction, radius in arcsec",6.1880468,9.0157339,8.8678441,26.051292,8.5230503,-10.525389,,
+DR5 r=0.15,210-200,232.74135,31.654782,nJy,"point-source correction, radius in arcsec",9.7372787,7.5539037,4.0735283,28.871362,13.260147,-14.931476,,
+DR5 r=0.25,F090W,33.667147,14.332695,nJy,"point-source correction, radius in arcsec",11.385992,7.9232248,3.1896936,1.6833574,18.014281,-5.1365918,,
+DR5 r=0.25,F115W,71.736695,38.969423,nJy,"point-source correction, radius in arcsec",34.050065,13.859412,12.420158,3.5868348,46.546772,0.40719353,,
+DR5 r=0.25,F182M,140.09682,165.89439,nJy,"point-source correction, radius in arcsec",106.86683,83.910143,94.923397,7.004841,150.74866,20.449062,,
+DR5 r=0.25,F200W,312.59281,172.8597,nJy,"point-source correction, radius in arcsec",94.186814,87.644651,114.38291,15.629641,139.52785,38.640181,,
+DR5 r=0.25,F210M,646.35845,177.50563,nJy,"point-source correction, radius in arcsec",117.42026,30.583375,125.4629,32.317922,148.07064,-27.519454,,
+DR5 r=0.25,F277W,217.40474,204.61767,nJy,"point-source correction, radius in arcsec",49.327231,97.505854,172.65475,10.870237,87.418268,58.913951,,
+DR5 r=0.25,210-182,506.26163,74.157887,nJy,"point-source correction, radius in arcsec",25.089259,53.326768,30.539502,33.068352,29.928941,-47.968515,,
+DR5 r=0.25,210-200,333.76563,78.193608,nJy,"point-source correction, radius in arcsec",38.036184,57.061276,11.079985,35.898938,50.382913,-66.159635,,
+DJA r=0.15,F435W,-3.2738683,5.3325346,nJy,"point-source correction, radius in arcsec",4.0995348,3.3670381,0.51575011,0.16369342,9.2893719,7.6738508,,
+DJA r=0.15,F090W,28.36972,12.757734,nJy,"point-source correction, radius in arcsec",6.1561266,10.908868,1.9612211,1.418486,12.72246,-0.0692269,,
+DJA r=0.15,F115W,61.278198,18.806841,nJy,"point-source correction, radius in arcsec",13.592189,11.448914,5.3370855,3.0639099,22.361015,1.6686122,,
+DJA r=0.15,F182M,108.49135,70.678971,nJy,"point-source correction, radius in arcsec",29.416624,53.73086,34.838885,5.4245675,53.985151,22.125851,,
+DJA r=0.15,F200W,288.40736,77.567492,nJy,"point-source correction, radius in arcsec",38.226668,51.648634,40.986695,14.420368,64.578523,20.716916,,
+DJA r=0.15,F210M,495.20539,86.196474,nJy,"point-source correction, radius in arcsec",45.745272,53.06031,43.689069,24.76027,70.683439,14.382016,,
+DJA r=0.15,F277W,213.07849,81.330274,nJy,"point-source correction, radius in arcsec",28.79642,49.343246,56.895673,10.653925,54.959773,6.6313673,,
+DJA r=0.15,210-182,386.71404,33.36466,nJy,"point-source correction, radius in arcsec",19.777184,1.1139596,8.8501833,25.347522,28.043382,-7.743835,,
+DJA r=0.15,210-200,206.79803,31.345937,nJy,"point-source correction, radius in arcsec",10.580234,6.5042793,2.7023739,28.653411,20.103484,-6.3348998,,
+DJA r=0.25,F435W,-10.585307,10.645949,nJy,"point-source correction, radius in arcsec",9.0602151,5.5007854,0.8425949,0.52926537,14.120129,9.1563537,,
+DJA r=0.25,F090W,40.909148,14.964156,nJy,"point-source correction, radius in arcsec",13.362377,5.1210351,3.8683274,2.0454574,19.741885,-8.5217594,,
+DJA r=0.25,F115W,77.717759,41.4771,nJy,"point-source correction, radius in arcsec",37.517248,10.433793,13.741971,3.8858879,49.034712,-2.2614456,,
+DJA r=0.25,F182M,132.94586,150.10903,nJy,"point-source correction, radius in arcsec",73.36026,79.414887,103.92345,6.6472932,114.54392,25.012355,,
+DJA r=0.25,F200W,340.0003,185.99869,nJy,"point-source correction, radius in arcsec",108.25983,77.7082,128.63809,17.000015,152.58699,32.462683,,
+DJA r=0.25,F210M,633.11584,203.0384,nJy,"point-source correction, radius in arcsec",137.71984,41.676893,139.70965,31.655792,174.87036,-25.718915,,
+DJA r=0.25,F277W,212.34289,218.32222,nJy,"point-source correction, radius in arcsec",57.517294,100.36707,184.8515,10.617145,94.515917,54.984021,,
+DJA r=0.25,210-182,500.16998,93.8093,nJy,"point-source correction, radius in arcsec",71.057027,37.737994,35.786198,32.346185,81.383805,-50.73127,,
+DJA r=0.25,210-200,293.11554,64.568277,nJy,"point-source correction, radius in arcsec",38.17248,36.031307,11.071557,35.931736,45.121221,-58.181598,,
+1286 g235m,Hb,1.8582983,0.56041544,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,1.9832159,4862.683
+1286 g235m,O4960,4.5562839,0.61264714,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.0229898,4960.295
+1286 g235m,O5008,11.549537,0.75047521,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.0426779,5008.24
+1286 g235m,Ha,6.4422325,0.45233932,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.6774634,6564.61
+1286 g140m,Hb,1.5211373,1.0350795,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,1.9835232,4862.683
+1286 g140m,O4960,3.0691846,0.96743996,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.0232643,4960.295
+1286 g140m,O5008,9.9674688,0.90265571,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.0426356,5008.24
+1286 g140m,Ha,5.7374184,0.81886171,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.6774072,6564.61
+1286 g395h,S9533,1.2117171,0.38461742,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,3.8879098,9533.2
+1286 g395h,He10833,0.79501561,0.26116212,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,4.4185604,10833.3
+1286 g395m,S9069,0.5595371,0.43648539,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,3.7009499,9071.1
+1286 g395m,S9533,1.2676238,0.28851641,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,3.8873989,9533.2
+1286 g395m,He10833,1.2238826,0.28659877,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,4.4183901,10833.3
+1286 g395m,PaB,0.57977945,0.27439493,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,5.2298064,12821.6
+1286 prism,Oblend,11.527191,1.4425364,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.0403817,
+1286 prism,Ha,3.9355816,1.2864513,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,2.6793738,6564.61
+1286 prism,S9069,0.43863874,0.65420325,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,3.7022954,9071.1
+1286 prism,S9533,0.061846974,0.59784466,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,3.8972848,9533.2
+1286 prism,He10833,1.0084261,0.32057959,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,4.421566,10833.3
+1286 prism,PaB,0.48915157,0.25563737,1e-18 erg/s/cm^2,"rows 10-13, zero based",,,,,,,5.2301702,12821.6
+3543 g395m-f290lp,Hb,0.24668169,0.12793871,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+3543 g395m-f290lp,O4960,0.29221008,0.11863608,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+3543 g395m-f290lp,O5008,0.50770758,0.10998233,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+3543 g395m-f290lp,Ha,0.6359996,0.10089491,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+5224 prism-clear,Hb,0.1417568,0.14360608,1e-18 erg/s/cm^2,three rows about 19 at z=5.4405,,,,,,,,
+5224 prism-clear,Oblend,1.022942,0.14545434,1e-18 erg/s/cm^2,three rows about 19 at z=5.4405,,,,,,,,
+5224 prism-clear,Ha,0.60846837,0.10605168,1e-18 erg/s/cm^2,three rows about 19 at z=5.4405,,,,,,,,
+4233 g395m-f290lp,Hb,-0.070652222,0.27754979,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+4233 g395m-f290lp,O4960,0.32388914,0.26628706,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+4233 g395m-f290lp,O5008,0.48716612,0.23586653,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+4233 g395m-f290lp,Ha,0.38386252,0.2037986,1e-18 erg/s/cm^2,three rows about 18 at z=5.4405,,,,,,,,
+SVO F182M,O5008,0.0013156869,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F182M,O4960,0.0050772307,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F182M,Hb,0.52208109,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F200W,O5008,2.9138404,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F200W,O4960,2.8611841,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F200W,Hb,2.7744811,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F210M,O5008,6.6933141,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F210M,O4960,6.6488132,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+SVO F210M,Hb,1.1912855,,nJy per 1e-18 erg/s/cm^2,photon-counting response,,,,,,,,
+DR5 projection F182M,-0.03,28.577849,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DR5 projection F182M,0,18.231165,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DR5 projection F182M,0.03,10.469352,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DR5 projection F200W,-0.03,41.414381,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DR5 projection F200W,0,29.417924,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DR5 projection F200W,0.03,19.204824,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DJA projection F182M,-0.03,24.503805,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DJA projection F182M,0,14.022586,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DJA projection F182M,0.03,6.6930616,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DJA projection F200W,-0.03,32.925966,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DJA projection F200W,0,22.908153,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DJA projection F200W,0.03,14.840316,,1e-18 erg/s/cm^2,cross-slit shift in arcsec,,,,,,,,
+DR5 r=0.15 lines,F182M,64.527072,6.4915566,1e-18 erg/s/cm^2,H beta and both oxygen lines,,,,,,,,
+DR5 r=0.15 lines,F200W,72.127584,12.666762,1e-18 erg/s/cm^2,H beta and both oxygen lines,,,,,,,,
+survey,10 sigma hit,149,,count,out of 164 in draw injection,,,,,,,,
+survey,10 sigma strict,41,,count,out of 164 in draw injection,,,,,,,,
+survey,CECILIA plus Skydex GN26089,1,,count,out of 3 in known cases,,,,,,,,
+survey,negative follow-up screen,1220,,count,out of 86017 in outside draw,,,,,,,,
+survey,spectra,99277,,count,,,,,,,,,
+survey,usable,86181,,count,,,,,,,,,
+survey,mass-selected groups,1200,,count,,,,,,,,,
+survey,unresolved groups,5,,count,,,,,,,,,
