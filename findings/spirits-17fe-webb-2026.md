@@ -84,8 +84,10 @@ Subtracting the 2016 Hubble image from the one of January 2018 leaves the outbur
 |---|---|---|
 | Hubble F160W | 18 Apr 2016 | 0.29 ± 0.47 µJy |
 | Hubble F160W | 16 Jan 2018 | 2.43 ± 0.49 µJy |
-| Webb F150W | 4 Nov 2026 | 2.0 µJy |
-| Webb F300M, F335M, F360M | 4 Nov 2026 | 4.2, 5.1 and 5.1 µJy |
+| Webb F150W | 10 Nov 2026 | 2.0 µJy |
+| Webb F300M | 10 Nov 2026 | 4.2 µJy |
+| Webb F335M | 7 Nov 2026 | 5.1 µJy |
+| Webb F360M | 8 Nov 2026 | 5.1 µJy |
 | Webb F770W, F1000W | 9 Nov 2026 | about 6 to 8 and 6 to 9 µJy |
 
 Two separate reductions agree within about 12% in the NIRCam filters. The MIRI values depend on the method. F1130W and F2100W show no secure source.
@@ -103,6 +105,10 @@ A second Webb image in the same filters would show whether the source is still f
 ## Data
 
 NASA, ESA and CSA via STScI/MAST. [Bond et al. (2022)](https://arxiv.org/abs/2202.11040) describe the outburst, its Hubble counterpart and the Spitzer light curve.
+
+## Corrections
+
+**27 December 2026:** The NIRCam dates in the table and in `photometry.csv` were wrong: we had given 4 November 2026 for every filter. The UTC dates are now taken from the exposure headers. The F187N value, listed only in the file, combines exposures of 7 and 8 November. The brightness values, the images and the MIRI dates are unchanged.
 
 ## AI disclosure
 
